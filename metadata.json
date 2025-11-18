@@ -1,0 +1,5 @@
+{
+  "name": "Neon Tetris Mobile",
+  "description": "A mobile-first, responsive Tetris clone with 10 difficulty levels, touch controls, and neon aesthetics.",
+  "requestFramePermissions": []
+}
